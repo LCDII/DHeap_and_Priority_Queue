@@ -25,14 +25,6 @@ public:
 	{
 
 	}
-	MinPriorityQueue(T* array, int sz)
-	{
-		storage.heapify(array, sz);
-	}
-	MinPriorityQueue(vector<T> array)
-	{
-		storage.heapify(array);
-	}
 	virtual T top()
 	{
 		size--;
@@ -71,14 +63,6 @@ public:
 	MaxPriorityQueue() : size(0)
 	{
 
-	}
-	MaxPriorityQueue(T* array, int sz)
-	{
-		storage.heapify(array, sz);
-	}
-	MaxPriorityQueue(vector<T> array)
-	{
-		storage.heapify(array);
 	}
 	
 	virtual T top()

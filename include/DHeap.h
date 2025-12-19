@@ -10,15 +10,12 @@ class DHeap
 public:
 
 	virtual ~DHeap() = default;
-
 	virtual T top() = 0;
 	virtual T peek() = 0;
 	virtual void insert(T element, double priority) = 0;
 	virtual void remove(T element) = 0;
 	virtual bool contains(T element) = 0;
 	virtual void update(T element, double newPriority) = 0;
-	virtual void heapify(vector<T> array) = 0;
-	virtual void heapify(T* array, int sz) = 0;
 };
 
 
@@ -202,15 +199,6 @@ public:
 			throw - 1;
 		}
 	}
-
-	void heapify(vector<T> array)
-	{
-
-	}
-	void heapify(T* array, int sz)
-	{
-
-	}
 };
 
 
@@ -297,7 +285,7 @@ class DMinHeap : public DHeap<T, D>
 				break;
 		}
 		pairs[ind] = current;
-	}
+	} 
 
 	int getIndexOfElement(T element)
 	{
@@ -399,15 +387,5 @@ public:
 		{
 			throw - 1;
 		}
-	}
-
-	void heapify(vector<T> array)
-	{
-		int currentIndex = firstLeafIndex()-1;
-		
-	}
-	void heapify(T* array, int sz)
-	{
-
 	}
 };
